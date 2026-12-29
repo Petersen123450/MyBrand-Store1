@@ -1,19 +1,85 @@
-# MyBrand Store
+# MyBrand Store 🛍️
 
-A small front-end shopping cart project built with HTML, CSS and vanilla JavaScript.
+A responsive online store built with HTML5, CSS3, and JavaScript. This project demonstrates modern front-end development skills, including product management, search functionality, and shopping cart interactions.
 
-## Files
-- `index.html` — page structure
-- `style.css` — responsive styling
-- `script.js` — products, search, cart, remove/clear actions, and Local Storage
+## 🚀 Features
 
-## Run it
-1. Extract the ZIP file.
-2. Open the `MyBrand-Store` folder in your code editor.
-3. Open `index.html` in a browser, or use VS Code Live Server.
-4. Add products to the cart, search, remove items, and refresh the page to test saved cart data.
+- Responsive website layout.
+- Product listing with product details.
+- Search and filter products.
+- Add products to the shopping cart.
+- Remove individual products from the cart.
+- Automatic cart total calculation.
+- Save cart data using Local Storage.
+- Clear the shopping cart.
+- Interactive user interface.
 
-## Notes
-- This is a front-end learning project. It does not process real payments or connect to a server.
-- The cart is saved in the browser's Local Storage on the current device/browser.
-- Product data is a sample array in `script.js`.
+## 🛠️ Technologies Used
+
+- **HTML5** – Website structure.
+- **CSS3** – Styling and responsive design.
+- **JavaScript (ES6+)** – Functionality and interactivity.
+- **Local Storage** – Saving shopping cart data.
+- **Git** – Version control.
+- **GitHub** – Repository hosting.
+
+## 📂 Project Structure
+
+```text
+MyBrand-Store/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+## 💻 Installation and Setup
+
+Follow these steps to run the project locally:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Petersen123450/MyBrand-Store1.git
+   ```
+
+2. Enter the project folder:
+
+   ```bash
+   cd MyBrand-Store1
+   ```
+
+3. Open the folder in Visual Studio Code.
+
+4. Open `index.html` in your browser.
+
+## 🌐 Live Demo
+
+Coming soon.
+
+## 📸 Screenshots
+
+Screenshots of the project can be added here later.
+
+## 🎯 Project Goals
+
+This project was created to practise and demonstrate:
+
+- Front-end development.
+- DOM manipulation.
+- JavaScript arrays and objects.
+- Event handling.
+- Local Storage.
+- Responsive web design.
+- Git and GitHub workflows.
+
+## 👨‍💻 Author
+
+**Petersen**
+
+GitHub: [@Petersen123450](https://github.com/Petersen123450)
+
+## 📄 License
+
+This project is created for educational and portfolio purposes.
